@@ -24,9 +24,12 @@ zshaddhistory() {
     # Only those that satisfy all of the following conditions are added to the history
     [[ ${#line} -ge 5
        && ${cmd} != alias
+       && ${cmd} != claude
        && ${cmd} != code
+       && ${cmd} != codex
        && ${cmd} != gaa
        && ${cmd} != gco
+       && ${cmd} != gemini
        && ${cmd} != ggpull
        && ${cmd} != ggpush
        && ${cmd} != glol
@@ -43,8 +46,10 @@ zshaddhistory() {
        && ${cmd} != pwd
        && ${cmd} != subl
        && ${cmd} != take
+       && ${cmd} != trae
        && ${cmd} != which
        && ${cmd} != z
+       && ${cmd} != zed
     ]]
 }
 zshaddhistory
