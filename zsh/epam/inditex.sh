@@ -8,9 +8,9 @@ fi
 fpath=(${ASDF_DIR}/completions $fpath)
 
 # https://ivm.docs.inditex.dev/ivm/latest/configuration/end-users/ivm-env-manager.html
-source ${ASDF_DIR}/plugins/ivm-java/util/ivm_environment_manager.sh
+# source ${ASDF_DIR}/plugins/ivm-java/util/ivm_environment_manager.sh
 autoload -Uz add-zsh-hook
-add-zsh-hook precmd ivm_setup_environment
+# add-zsh-hook precmd ivm_setup_environment
 # export IVM_ENV_MANAGER_LOG=1
 
 ### MANAGED BY RANCHER DESKTOP START (DO NOT EDIT)

@@ -10,7 +10,9 @@ source $DOT_FILES_REPO/zsh/fzf.sh
 source $DOT_FILES_REPO/zsh/glow.sh
 source $DOT_FILES_REPO/zsh/kondo.sh
 source $DOT_FILES_REPO/zsh/lazydocker.sh
+source $DOT_FILES_REPO/zsh/ngrok.sh
 source $DOT_FILES_REPO/zsh/nvm.sh
+source $DOT_FILES_REPO/zsh/pyenv.sh
 source $DOT_FILES_REPO/zsh/node.sh
 source $DOT_FILES_REPO/zsh/saferm.sh
 source $DOT_FILES_REPO/zsh/bat.sh
