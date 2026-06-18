@@ -1,0 +1,96 @@
+{
+  "enabledPlugins": {
+    "engram@engram": true,
+    "ponytail@ponytail": true
+  },
+  "extraKnownMarketplaces": {
+    "engram": {
+      "source": {
+        "repo": "Gentleman-Programming/engram",
+        "source": "github"
+      }
+    },
+    "ponytail": {
+      "source": {
+        "repo": "DietrichGebert/ponytail",
+        "source": "github"
+      }
+    }
+  },
+  "feedbackSurveyState": {
+    "lastShownTime": 1754415017574
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "command": "rtk hook claude",
+            "type": "command"
+          }
+        ],
+        "matcher": "Bash"
+      }
+    ]
+  },
+  "mcpServers": {
+    "drawio": {
+      "args": [
+        "@drawio/mcp"
+      ],
+      "command": "npx"
+    },
+    "engram": {
+      "args": [
+        "mcp"
+      ],
+      "command": "engram"
+    },
+    "ponytail": {
+      "args": [
+        "mcp"
+      ],
+      "command": "ponytail"
+    }
+  },
+  "model": "eu.anthropic.claude-opus-4-7[1m]",
+  "permissions": {
+    "allow": [
+      "Bash(rtk*)",
+      "mcp__engram__mem_capture_passive",
+      "mcp__engram__mem_compare",
+      "mcp__engram__mem_context",
+      "mcp__engram__mem_current_project",
+      "mcp__engram__mem_doctor",
+      "mcp__engram__mem_get_observation",
+      "mcp__engram__mem_judge",
+      "mcp__engram__mem_save",
+      "mcp__engram__mem_save_prompt",
+      "mcp__engram__mem_search",
+      "mcp__engram__mem_session_end",
+      "mcp__engram__mem_session_start",
+      "mcp__engram__mem_session_summary",
+      "mcp__engram__mem_suggest_topic_key",
+      "mcp__engram__mem_update",
+      "mcp__plugin_engram_engram__mem_capture_passive",
+      "mcp__plugin_engram_engram__mem_compare",
+      "mcp__plugin_engram_engram__mem_context",
+      "mcp__plugin_engram_engram__mem_current_project",
+      "mcp__plugin_engram_engram__mem_doctor",
+      "mcp__plugin_engram_engram__mem_get_observation",
+      "mcp__plugin_engram_engram__mem_judge",
+      "mcp__plugin_engram_engram__mem_save",
+      "mcp__plugin_engram_engram__mem_save_prompt",
+      "mcp__plugin_engram_engram__mem_search",
+      "mcp__plugin_engram_engram__mem_session_end",
+      "mcp__plugin_engram_engram__mem_session_start",
+      "mcp__plugin_engram_engram__mem_session_summary",
+      "mcp__plugin_engram_engram__mem_suggest_topic_key",
+      "mcp__plugin_engram_engram__mem_update"
+    ]
+  },
+  "statusLine": {
+    "command": "~/.claude/statusline-command.sh",
+    "type": "command"
+  }
+}
