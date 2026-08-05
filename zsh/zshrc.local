@@ -37,11 +37,8 @@ source $DOT_FILES_REPO/zsh/ai-cli.sh
 
 source $DOT_FILES_REPO/zsh/gpg.sh
 
-# EPAM Inditex
-source $DOT_FILES_REPO/zsh/epam/inditex.sh
+source $DOT_FILES_REPO/zsh/fastfetch.sh
 
 autoload -U compinit && compinit
-
-test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
 
 source /opt/homebrew/share/zsh-history-substring-search/zsh-history-substring-search.zsh
