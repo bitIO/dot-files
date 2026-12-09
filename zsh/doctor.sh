@@ -17,6 +17,7 @@ dotfiles-doctor() {
     grok        "npm install -g @vibe-kit/grok-cli"
     kondo       "brew install kondo"
     lazydocker  "brew install lazydocker"
+    lazygit     "brew install lazygit"
     nvim        "brew install neovim"
     opencode    "npm install -g opencode-ai"
     qwen        "npm install -g @qwen-code/qwen-code@latest"
