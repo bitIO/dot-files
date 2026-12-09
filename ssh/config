@@ -1,21 +1,17 @@
+# Added by OrbStack: 'orb' SSH host for Linux machines
+# This only works if it's at the top of ssh_config (before any Host blocks).
+Include ~/.orbstack/ssh/config
+
+# Private hosts (homelab, work accounts) live outside this public repo.
+# Must stay before any Host block, or it only applies inside that block.
+Include ~/.ssh/config.local
+
 Host *
-ServerAliveInterval 240
+    ServerAliveInterval 240
 
 # BITIO ACCOUNT
-# =========================================
-Host github.com
+# =============================================================================
+Host bitio.github.com
     HostName github.com
     User git
-    IdentityFile ~/.ssh/id_rsa_personal
-Host bitbucket.org
-    HostName bitbucket.org
-    user git
-    IdentityFile ~/.ssh/id_rsa_personal
-Host git.epam.com
-    HostName git.epam.com
-    user git
-    IdentityFile ~/.ssh/id_epam
-Host eu.git.epam.com
-    HostName eu.git.epam.com
-    user git
-    IdentityFile ~/.ssh/id_epam
+    IdentityFile ~/.ssh/id_personal

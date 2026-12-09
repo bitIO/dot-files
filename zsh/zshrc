@@ -130,5 +130,14 @@ fi
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
+# BunVM
+export BUNVM_DIR="/Users/Francisco_Calle/.bunvm"
+source "$BUNVM_DIR/bunvm.sh"
+
+# kimi-code
+export PATH="/Users/Francisco_Calle/.kimi-code/bin:$PATH"
+
 export DOT_FILES_REPO="$HOME/Dev/bitio/dot-files"
 source $DOT_FILES_REPO/zsh/zshrc.local
+
+[[ ! -f ~/.zshrc.notrack ]] || source ~/.zshrc.notrack

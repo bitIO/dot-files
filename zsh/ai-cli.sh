@@ -5,14 +5,17 @@ if [ ! -x "$(command -v opencode)" ]; then
     echo "🔥 OpenCode CLI not installed (npm i -g opencode-ai)"
 fi
 
-# https://ai-claude.net/code/
+# https://docs.claude.com/en/docs/claude-code
 if [ ! -x "$(command -v claude)" ]; then
-    echo "🔥 Claude Code not installed (npm install -g @anthropic-ai/claude-code)"
+    echo "🔥 Claude Code not installed (curl -fsSL https://claude.ai/install.sh | bash)"
+else
+    alias claude-work='CLAUDE_CONFIG_DIR=~/.claude claude'
+    alias claude-personal='CLAUDE_CONFIG_DIR=~/.claude-personal claude'
 fi
 
 # https://github.com/features/copilot/cli/
 if [ ! -x "$(command -v copilot)" ]; then
-    echo "🔥 GitHub Copilot CLI not installed (npm install -g @github/copilot-cli)"
+    echo "🔥 GitHub Copilot CLI not installed (npm install -g @github/copilot)"
 fi
 
 # https://openai.com/es-ES/codex/
