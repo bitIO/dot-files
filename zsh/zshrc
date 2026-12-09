@@ -91,9 +91,9 @@ plugins=(
   pip
   poetry
   python
-  nvm
   urltools
   zoxide
+  fzf-tab
   zsh-autosuggestions
   zsh-safe-rm
   zsh-syntax-highlighting
@@ -107,13 +107,6 @@ source $ZSH/oh-my-zsh.sh
 
 # You may need to manually set your language environment
 # export LANG=en_US.UTF-8
-
-# Preferred editor for local and remote sessions
-if [[ -n $SSH_CONNECTION ]]; then
-  export EDITOR='vim'
-else
-  export EDITOR='mvim'
-fi
 
 # Compilation flags
 # export ARCHFLAGS="-arch x86_64"
@@ -131,11 +124,11 @@ fi
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
 # BunVM
-export BUNVM_DIR="/Users/Francisco_Calle/.bunvm"
+export BUNVM_DIR="$HOME/.bunvm"
 source "$BUNVM_DIR/bunvm.sh"
 
 # kimi-code
-export PATH="/Users/Francisco_Calle/.kimi-code/bin:$PATH"
+export PATH="$HOME/.kimi-code/bin:$PATH"
 
 export DOT_FILES_REPO="$HOME/Dev/bitio/dot-files"
 source $DOT_FILES_REPO/zsh/zshrc.local

@@ -8,9 +8,9 @@
 	name = Francisco Calle Moreno
 	email = francisco.calle.moreno@gmail.com
 [core]
-	excludesfile = /Users/Francisco_Calle/.gitignore_global
+	excludesfile = ~/.gitignore_global
 [commit]
-	template = /Users/Francisco_Calle//.stCommitMsg
+	template = ~/.stCommitMsg
 [filter "lfs"]
 	clean = git-lfs clean -- %f
 	smudge = git-lfs smudge -- %f
@@ -27,3 +27,6 @@
 	helper = /usr/local/share/gcm-core/git-credential-manager
 [credential "https://dev.azure.com"]
 	useHttpPath = true
+[alias]
+	lol = log --graph --decorate --abbrev-commit --all --pretty=format:'%C(auto)%h%d%Creset %s %Cgreen%ad%Creset by %Cblue%cn%Creset' --date=relative
+	changelog = "!_() { t=$(git describe --abbrev=0 --tags); git log ${t}..HEAD --no-merges --pretty=format:'* %s';  }; _"

@@ -2,6 +2,9 @@
 
 You know, everyone has his own ones 😅👴🏼
 
+New machine: `./install.sh` (Homebrew + `Brewfile`, oh-my-zsh and its plugins, and every symlink below).
+Missing tools are reported once a day; run `dotfiles-doctor` to check any time.
+
 Live config is symlinked from `$HOME` into this repo:
 
 | Repo | Linked as |

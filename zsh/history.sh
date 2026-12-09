@@ -52,4 +52,3 @@ zshaddhistory() {
        && ${cmd} != zed
     ]]
 }
-zshaddhistory

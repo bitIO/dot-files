@@ -1,23 +1,5 @@
-if [ ! -x "$(command -v npm)" ]; then
-  echo "npm not found. Install nvm first"
-else
-  INSTALLED_PACKAGES=$(npm list -g --depth=0 -p | awk '{print $1}')
-
-  # array of packages to check
-  PACKAGES_TO_CHECK=(
-    "http-server"
-    "npm-check-updates"
-    "ntl"
-  )
-
-
-  for PACKAGE in $PACKAGES_TO_CHECK; do
-    if [[ ! $INSTALLED_PACKAGES =~ $PACKAGE ]]; then
-      # echo print in red
-      echo "🔥 [NPM] $PACKAGE not found. Install with npm: \033[0;31m npm install -g $PACKAGE\033[0m"
-    fi
-  done
-fi
+# Node versions: switches on cd when a .nvmrc/.node-version is found (also in parent dirs)
+(( $+commands[fnm] )) && eval "$(fnm env --use-on-cd --version-file-strategy=recursive --shell zsh)"
 
 if [ "$(command -v ntl)" ]; then
   if [ "$(command -v yarn)" ]; then

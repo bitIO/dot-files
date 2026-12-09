@@ -1,11 +1,6 @@
 #cspell:words fastfetch
 
-# check if fastfetch is installed
-if ! command -v fastfetch &> /dev/null; then
-    echo "fastfetch is not installed. Install it with brew: "
-    echo "  brew install fastfetch"
-    return 1
-fi
+(( $+commands[fastfetch] )) || return 0
 
 # Check if fastfetch.lock exists; if it does, check if it has been updated today. If not, run fastfetch and update the lock file.
 if [ -f "$HOME/.fastfetch.lock" ]; then
