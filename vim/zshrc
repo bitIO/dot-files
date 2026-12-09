@@ -9,8 +9,7 @@ else
     echo "Neovim not installed (brew install neovim)"
 fi
 
-if [ ! -d $HOME/.config/nvim ]; then
-  git clone https://github.com/LazyVim/starter ~/.config/nvim
-  rm -rf ~/.config/nvim/.git
+if [ ! -e $HOME/.config/nvim ]; then
+  ln -s $DOT_FILES_REPO/vim/nvim $HOME/.config/nvim
 fi
 

@@ -10,7 +10,7 @@ dockerCleance() {
   printf "\e[0m"
   if [ "$CONTINUE" != "yes" ]; then
     echo "Reset has been canceled as per your request"
-    exit 0
+    return 0
   fi
   docker stop $(docker ps -a -q)
   docker rm -f $(docker ps -a -q)
